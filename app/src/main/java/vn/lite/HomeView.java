@@ -131,7 +131,7 @@ class HomeView extends View {
   }
 
   protected void onDraw(Canvas c) {
-    int w = getWidth(), size = (int) Math.min(dp(54), Math.min(w / 4f * .65f, Math.min(cellH(), rowH(1)) * .65f));
+    int w = getWidth(), size = (int) (1.1f * Math.min(dp(54), Math.min(w / 4f * .65f, Math.min(cellH(), rowH(1)) * .65f)));
     c.translate(0, getPaddingTop());
     float ch = cellH();
     for (int p = 0; p < pages.size(); p++) {
